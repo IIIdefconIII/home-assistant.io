@@ -87,3 +87,6 @@ Also, with **power_on_enabled** as True, the Aquos logo on your TV will stay on 
 - LC-80LE632U
 
 If your model is not on the list, give it a test. If everything works correctly, then add it to the list on [GitHub](https://github.com/home-assistant/home-assistant.io/blob/current/source/_integrations/aquostv.markdown).
+
+Buttom line,
+If you cant get this working you can always try to use HDMI CEC auto start signals on yourt reciever or Nvidia Shield device.
