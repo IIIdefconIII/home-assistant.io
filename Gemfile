@@ -24,8 +24,8 @@ group :jekyll_plugins do
   gem 'jekyll-toc', '0.19.0'
 end
 
-gem 'sinatra', '4.0.0'
-gem 'nokogiri', '1.16.7'
+gem 'sinatra', '4.2.0'
+gem 'nokogiri', '1.18.9'
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
 # and associated library
